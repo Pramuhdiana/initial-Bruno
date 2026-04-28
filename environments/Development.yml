@@ -1,0 +1,8 @@
+name: Development
+variables:
+  - secret: true
+    name: token
+  - name: manufacture
+    value: https://mas.sanivokasi.com/manufactur/api
+  - name: purchasing
+    value: https://mas.sanivokasi.com/purchasing/api
